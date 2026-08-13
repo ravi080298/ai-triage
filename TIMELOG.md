@@ -15,25 +15,3 @@ Date | Time | Core Focus & Deliverables |
 2026-08-12 | 2.0h | AI Integration & Schema Validation: Refactored AI service to functional architecture (`ai.service.ts`), added Zod runtime schema validation (`AiTriageResponseSchema`), simulated network latency/failures, and built Debug Mode toggle with raw JSON inspector.
 
 2026-08-12 | 2.0h | Error Handling & Async States: Created unified `ErrorPage` (404, 500, 503 support) with `ApiError` handling, added Skeleton loader UI for inbox table, and built actionable empty filter states. |
-
-## 🚀 Getting Started
-
-Follow these steps to set up and run the project locally.
-
-### Prerequisites
-
-Make sure you have the following installed on your machine:
-
-- **Node.js**: `v18.x` or higher (recommended `v20+`)
-- **npm**: `v9.x` or higher (or `pnpm` / `yarn`)
-
----
-
-### 📦 Installation
-
-1. **Clone the repository:**
-   ```bash
-   git clone https://github.com/ravi080298/ai-triage.git
-   cd ai-triage-inbox
-   ```
-   npm install

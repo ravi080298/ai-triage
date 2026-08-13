@@ -27,3 +27,45 @@
 
 4. **Automated Accessibility Testing in CI/CD:**
    - Add React Testing Library or jest automated E2E tests that always keep our code conssistent, bug free, avoid to fail any corner case and didn't get production bug.
+
+### What Was Changed to Improve Performance
+
+**DOM Node Reduction & Native Controls:**
+
+- Replaced heavy custom dropdown overlays with lightweight native `<select>` controls styled via Tailwind. This reduced total DOM depth, eliminated unnecessary JS event listeners, and improved initial render times.
+
+**CSS Hardware Acceleration:**
+
+- Used composited Tailwind utilities (`transition-colors`, `will-change-transform`) for active button focus rings and modal backdrops, ensuring 60 FPS animations without triggering layout repaints.
+
+### 🛑 What Was Intentionally NOT Optimized (And Why)
+
+1. **Artificial Network Latency in Services (`300ms` / `800ms` Delays):**
+   - _Why:_ The mock services deliberately retain artificial `setTimeout` delays to simulate real-world REST/AI API latency. This allows testing of UI Skeleton loaders, disabled button states, and `AbortController` signal handling.
+
+2. **Virtual Scrolling (`@tanstack/react-virtual`):**
+   - _Why:_ For the current dataset size (~50–100 items), standard DOM rendering yields instant paisnt times without memory overhead. Introducing virtualization premature optimization would add extra bundle weight for negligible gain.
+
+### lighthouse screenshot: https://drive.google.com/file/d/1RROT7zedlRRK9unjNu5EFbYYCvtRVxMH/view?usp=drive_link
+
+## 🚀 Getting Started
+
+Follow these steps to set up and run the project locally.
+
+### Prerequisites
+
+Make sure you have the following installed on your machine:
+
+- **Node.js**: `v18.x` or higher (recommended `v20+`)
+- **npm**: `v9.x` or higher (or `pnpm` / `yarn`)
+
+---
+
+### 📦 Installation
+
+1. **Clone the repository:**
+   ```bash
+   git clone https://github.com/ravi080298/ai-triage.git
+   cd ai-triage-inbox
+   ```
+   npm install
